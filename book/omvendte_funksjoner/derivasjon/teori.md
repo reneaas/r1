@@ -692,7 +692,7 @@ For en del funksjoner er det vanskelig å løse likningen $f(x) = y$ ved regning
 En funksjon $f$ er gitt ved
 
 $$
-f(x) = x^2 e^{-x} \qder D_f = [0, 2\rangle.
+f(x) = x^2 e^{-x} \qder D_f = \langle \gets, 0].
 $$
 
 Bestem $\left(f^{-1}\right)'(1)$.
@@ -700,7 +700,7 @@ Bestem $\left(f^{-1}\right)'(1)$.
 
 ::::{solution}
 ---
-dropdown: 0
+open:
 ---
 
 > Bruk CAS-vinduet til å følge regningen i eksempelet.
