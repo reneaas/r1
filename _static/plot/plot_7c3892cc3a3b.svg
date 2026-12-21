@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-10-13T16:47:34.410055</dc:date>
+    <dc:date>2026-11-19T12:17:03.331587</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.9.1, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -127,26 +127,26 @@ z
    </g>
    <g id="line2d_1">
     <defs>
-     <path id="ma18e99a035" d="M 3 0 
+     <path id="m79b2451c3e" d="M 3 0 
 L -3 -3 
 L -3 3 
 z
 " style="stroke: #000000; stroke-linejoin: miter"/>
     </defs>
     <g>
-     <use xlink:href="#ma18e99a035" x="447" y="272.551768" style="stroke: #000000; stroke-linejoin: miter"/>
+     <use xlink:href="#m79b2451c3e" x="447" y="272.551768" style="stroke: #000000; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="line2d_2">
     <defs>
-     <path id="me7f5ec3fc8" d="M 0 -3 
+     <path id="m3d88089f2d" d="M 0 -3 
 L -3 3 
 L 3 3 
 z
 " style="stroke: #000000; stroke-linejoin: miter"/>
     </defs>
     <g>
-     <use xlink:href="#me7f5ec3fc8" x="28.122382" y="23.55884" style="stroke: #000000; stroke-linejoin: miter"/>
+     <use xlink:href="#m3d88089f2d" x="28.122382" y="23.55884" style="stroke: #000000; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="line2d_3">
@@ -204,7 +204,7 @@ L 304.070765 283.962881
 L 423.694079 265.421869 
 L 447 261.913431 
 L 447 261.913431 
-" clip-path="url(#pd0bec7fe17)" style="fill: none; stroke: #0072b2; stroke-width: 3; stroke-linecap: square"/>
+" clip-path="url(#p55dad7fee0)" style="fill: none; stroke: #0072b2; stroke-width: 3; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 28.122382 334.8 
@@ -294,7 +294,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pd0bec7fe17">
+  <clipPath id="p55dad7fee0">
    <rect x="24.631736" y="23.55884" width="422.368264" height="311.24116"/>
   </clipPath>
  </defs>
